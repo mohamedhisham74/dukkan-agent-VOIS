@@ -1,0 +1,11 @@
+# Python 3.11; notebook Parts 1–6 and the optional Gemini token-count cell.
+# Part 7 also needs the main Dukkan project's requirements and source code.
+numpy
+pandas
+matplotlib
+transformers
+sentence-transformers
+python-dotenv
+google-genai
+jupyterlab
+ipykernel
